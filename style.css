@@ -9,7 +9,7 @@ body{
 }
 
 nav{
-    background:#0077ff;
+    background:#001f54;
     padding:20px;
     text-align:center;
 
@@ -42,7 +42,7 @@ nav a:hover{
 
 .hero{
     min-height: 500px;
-    background:#0b5ed7;
+    background:#001f54;
     padding:100px 20px;
     background-size:cover;
     background-position:center;
@@ -159,7 +159,7 @@ button{
     margin-bottom:15px;
 }
 footer{
-    background:#0b5ed7;
+    background:#001f54;
     color:white;
     text-align:center;
     padding:40px;
@@ -242,7 +242,7 @@ footer{
 }
 
 .ticket-card h2{
-    color:#0b5ed7;
+    color:#002855;
     margin-bottom:10px;
 }
 .contact-page{
@@ -260,7 +260,7 @@ footer{
 }
 
 .contact-card h2{
-    color:#0b5ed7;
+    color:#002855;
     margin-top:25px;
 }
 input, textarea{
@@ -313,4 +313,31 @@ nav a i {
     nav a {
         font-size: 18px;
     }
+}
+nav {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+
+    animation: slideDown 0.6s ease;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-100%);
+    }
+
+    to {
+        transform: translateY(0);
+    }
+}
+
+nav i {
+    transition: transform 0.3s ease;
+}
+
+nav a:hover i {
+    transform: scale(1.3);
 }
