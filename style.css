@@ -10,7 +10,7 @@ body{
 
 nav{
     background:#001f54;
-    padding:20px;
+    padding:10px;
     text-align:center;
 
     position:sticky;
@@ -20,14 +20,14 @@ nav{
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 15px;
+    gap: 5px;
 }
 
 nav a{
     color:white;
     text-decoration:none;
-    margin:20px;
-    font-size:20px;
+    margin:8px;
+    font-size:18px;
     font-weight:bold;
 
      display: flex;
@@ -308,11 +308,13 @@ nav a i {
 }
 @media (max-width: 768px) {
     nav {
-        gap: 10px;
+        padding:8px;
+        gap:5px;
     }
 
     nav a {
-        font-size: 18px;
+        margin:5px;
+        font-size: 16px;
     }
 }
 nav {
